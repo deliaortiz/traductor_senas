@@ -1,0 +1,40 @@
+# ============================
+#   Proyecto: TRADUCTOR_SENAS
+# ============================
+
+# Entornos virtuales
+venv/
+venv310/
+.env/
+.venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración de VSCode
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Modelos grandes 
+*.tflite
+*.task
+
+# Carpetas de cache de pip
+pip-wheel-metadata/
+pip-selfcheck.json
+
+
+# Archivos de PyInstaller (si generás .exe)
+build/
+dist/
+*.spec
